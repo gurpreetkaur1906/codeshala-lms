@@ -1,0 +1,5 @@
+storage/videos/*
+storage/resources/*
+!storage/videos/.gitkeep
+!storage/resources/.gitkeep
+*.log
